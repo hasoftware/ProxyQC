@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Runtime outputs
+proxy_report.json
+proxy_report.csv
+ip_reputation_report.json
+history.csv
+bao_cao_proxy.txt
+shot.png
+titlebar.png
+
+# Claude Code local state
+.claude/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
